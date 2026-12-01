@@ -1,0 +1,12 @@
+Task: Add (or clean up) a minimal, lightweight in-game performance overlay in this project (D:\victory-4060-ultimate).
+
+What the UI should show:
+- Clean, compact dark semi-transparent corner box (top-left or top-right)
+- Current FPS (and frametime in ms)
+- Dedicated VRAM usage (MB) and Shared/System RAM usage if already tracked
+- Toggleable with a hotkey (like F2) so it doesn't clutter the screen
+
+Strict rules:
+1. DO NOT edit any files yet. First, search the codebase to see if an overlay/HUD (like ImGui or an existing F1 debug menu) already exists.
+2. Tell me the exact file(s) you plan to edit and how you will keep the overlay zero-overhead (no extra allocations or heavy draw calls).
+3. Wait for my "GO" before making any code changes. Do not touch unrelated rendering or VRAM code.

@@ -1,0 +1,7 @@
+# Saved by the F1 menu; applied over launcher settings at every start.
+VICTORY_AMBIENT=0.8
+VICTORY_MENU_FRAMEGEN=0
+VICTORY_MOUSE_INVERT=0
+VICTORY_MENU_FPS=60
+VICTORY_MENU_DLSS=performance
+VICTORY_MOUSE_SENS=250
